@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Femina Sandip Harde | Investment Banking Operations Professional</title>
+  <meta name="description" content="Portfolio of Femina Sandip Harde — Investment Banking Operations Professional & Electrical Engineering Graduate skilled in KYC/AML, Derivatives, Hedge Fund Accounting, Excel, Power BI, Tableau, and SQL." />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for Crisp Financial & Social Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070D1F',
+              900: '#0B132B',
+              800: '#1C2541',
+              700: '#2A3759',
+            },
+            gold: {
+              400: '#E6C65B',
+              500: '#D4AF37',
+              600: '#B48E22',
+              700: '#8F6F15',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom CSS for Subtle Animations & Scroll Reveal -->
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Subtle Hero Grid Pattern */
+    .hero-grid {
+      background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    /* Reveal on scroll animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Glassmorphism Navbar */
+    .glass-nav {
+      background: rgba(11, 19, 43, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B132B;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- ==================== STICKY NAVIGATION ==================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-800/80 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand / Monogram -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-navy-950 font-display font-extrabold text-lg shadow-lg shadow-gold-500/20 group-hover:scale-105 transition-transform">
+            FH
+          </div>
+          <div>
+            <span class="text-white font-display font-bold text-base sm:text-lg tracking-tight block leading-none">
+              Femina Harde
+            </span>
+            <span class="text-gold-400 text-[11px] font-medium tracking-wider uppercase block mt-0.5">
+              IB Operations
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+          <a href="#about" class="hover:text-gold-400 transition-colors">About</a>
+          <a href="#skills" class="hover:text-gold-400 transition-colors">Skills</a>
+          <a href="#projects" class="hover:text-gold-400 transition-colors">Case Study</a>
+          <a href="#experience" class="hover:text-gold-400 transition-colors">Experience & Education</a>
+          <a href="#contact" class="hover:text-gold-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop Action Button -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="assets/Femina Sandip Harde.pdf" download="Femina Sandip Harde.pdf"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm shadow-md shadow-gold-500/20 transition-all hover:-translate-y-0.5">
+            <i class="fa-solid fa-file-arrow-down"></i>
+            <span>Resume</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu"
+                class="md:hidden p-2.5 rounded-xl text-slate-200 hover:text-gold-400 hover:bg-navy-800 transition-colors">
+          <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-b border-slate-800 px-4 pt-2 pb-6 space-y-2">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">About</a>
+      <a href="#skills" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">Skills & Tools</a>
+      <a href="#projects" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">Case Study</a>
+      <a href="#experience" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">Experience & Education</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-navy-800 hover:text-gold-400 font-medium">Contact</a>
+      <div class="pt-2">
+        <a href="assets/Femina Sandip Harde.pdf" download="Femina Sandip Harde.pdf"
+           class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gold-500 text-navy-950 font-semibold text-sm shadow-lg">
+          <i class="fa-solid fa-download"></i>
+          <span>Download Resume (PDF)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="home" class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 bg-navy-900 text-white overflow-hidden hero-grid">
+    <!-- Decorative Ambient Glows -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 -left-24 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-16">
+        
+        <!-- Left Content Column -->
+        <div class="flex-1 text-center lg:text-left">
+          <!-- Status Pill -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/30 text-gold-400 text-xs sm:text-sm font-medium mb-6 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Open to Investment Banking Operations Roles</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight text-white leading-[1.15]">
+            Femina Sandip Harde
+          </h1>
+
+          <p class="mt-4 text-lg sm:text-xl font-medium text-gold-400">
+            Investment Banking Operations Professional &amp; Electrical Engineering Graduate
+          </p>
+
+          <p class="mt-5 text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Analytical Engineering graduate (RTMNU) trained in <strong class="text-white font-semibold">Investment Banking Operations</strong> (Imarticus Learning &amp; Pegasus Institution). Specialized in <strong class="text-white font-semibold">KYC/AML compliance, Derivatives, and Hedge Fund Accounting</strong>, backed by strong proficiency in Excel, Power BI, Tableau, and SQL.
+          </p>
+
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
+            <!-- Direct Resume Download Button -->
+            <a href="assets/Femina Sandip Harde.pdf" download="Femina Sandip Harde.pdf"
+               class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-300 text-navy-950 font-bold text-sm sm:text-base shadow-lg shadow-gold-500/25 transition-all hover:-translate-y-0.5">
+              <i class="fa-solid fa-file-pdf text-lg"></i>
+              <span>Download Resume</span>
+            </a>
+
+            <!-- LinkedIn Profile Link -->
+            <a href="https://www.linkedin.com/in/femina-sandip-harde-0b606b454" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white border border-slate-700 hover:border-gold-500/50 font-semibold text-sm sm:text-base transition-all hover:-translate-y-0.5">
+              <i class="fa-brands fa-linkedin text-[#0A66C2] bg-white rounded-sm px-0.5 text-base"></i>
+              <span>LinkedIn</span>
+            </a>
+
+            <!-- GitHub Profile Link -->
+            <a href="https://github.com/sharde284-design" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white border border-slate-700 hover:border-gold-500/50 font-semibold text-sm sm:text-base transition-all hover:-translate-y-0.5">
+              <i class="fa-brands fa-github text-lg"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <!-- Quick Meta Strip -->
+          <div class="mt-8 pt-6 border-t border-slate-800/90 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-400">
+            <span class="inline-flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-gold-400"></i>
+              Nagpur, Maharashtra, India
+            </span>
+            <span class="inline-flex items-center gap-2">
+              <i class="fa-solid fa-envelope text-gold-400"></i>
+              sharde284@gmail.com
+            </span>
+            <span class="inline-flex items-center gap-2">
+              <i class="fa-solid fa-phone text-gold-400"></i>
+              +91 7378942993
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Profile Image Column -->
+        <div class="flex-shrink-0 relative">
+          <!-- Outer Decorative Ring -->
+          <div class="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full p-2 bg-gradient-to-tr from-gold-600 via-gold-400 to-navy-700 shadow-2xl shadow-black/50">
+            <div class="w-full h-full rounded-full overflow-hidden bg-navy-800 border-4 border-navy-900 relative flex items-center justify-center">
+              <!-- Profile Photo from assets/profile.jpeg -->
+              <img
+                src="assets/profile.jpeg"
+                alt="Femina Sandip Harde"
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; document.getElementById('profile-fallback').classList.remove('hidden');"
+              />
+              <!-- Graceful SVG Avatar Fallback if assets/profile.jpeg isn't loaded yet -->
+              <div id="profile-fallback" class="hidden w-full h-full flex flex-col items-center justify-center bg-gradient-to-b from-navy-800 to-navy-950 text-center p-4">
+                <div class="w-20 h-20 rounded-full bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-gold-400 text-3xl font-display font-bold mb-2">
+                  FH
+                </div>
+                <span class="text-xs text-slate-300 font-medium">Femina Sandip Harde</span>
+                <span class="text-[10px] text-slate-400 mt-0.5">assets/profile.jpeg</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Credential Badge -->
+          <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:-left-4 bg-white text-navy-900 px-4 py-2.5 rounded-2xl shadow-xl border border-slate-200 flex items-center gap-3 whitespace-nowrap">
+            <div class="w-9 h-9 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 leading-none">Certified In</p>
+              <p class="text-xs sm:text-sm font-bold text-navy-900 mt-0.5">IB Operations (CIBOP)</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT & SUMMARY SECTION ==================== -->
+  <section id="about" class="py-20 sm:py-24 bg-white border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal">
+        <div class="flex items-center gap-2 text-gold-600 font-semibold text-xs sm:text-sm uppercase tracking-widest mb-2">
+          <span class="w-8 h-0.5 bg-gold-500"></span>
+          <span>Professional Profile</span>
+        </div>
+        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900">
+          Bridging Engineering Precision with Global Financial Operations
+        </h2>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <!-- Main Narrative -->
+        <div class="lg:col-span-7 space-y-5 text-slate-600 text-base sm:text-[1.05rem] leading-relaxed reveal">
+          <p>
+            I am a <strong class="text-navy-900 font-semibold">Bachelor of Engineering (Electrical)</strong> graduate from Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU, Class of 2020) driven by a commitment to continuous learning, operational accuracy, and impactful problem-solving.
+          </p>
+          <p>
+            Following hands-on industrial experience as a <strong class="text-navy-900 font-semibold">Quality Engineer at Yazaki India</strong>, I transitioned into the financial services domain by completing the <strong class="text-navy-900 font-semibold">Certified Investment Banking Operations Professional (CIBOP)</strong> program from Imarticus Learning alongside specialized Investment Banking coursework at Pegasus Institution.
+          </p>
+          <p>
+            Today, I bring a disciplined, process-oriented mindset to <strong class="text-navy-900 font-semibold">KYC/AML compliance, Derivatives trade lifecycle, and Hedge Fund Accounting</strong>—supported by practical data analysis capabilities across <strong class="text-navy-900 font-semibold">Microsoft Excel, Power BI, Tableau, and SQL</strong>.
+          </p>
+
+          <!-- Languages & Interests Pills -->
+          <div class="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <div class="flex items-center gap-2 text-navy-900 font-semibold text-sm mb-2">
+                <i class="fa-solid fa-language text-gold-600"></i>
+                <span>Languages Spoken</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">English</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Hindi</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Marathi</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <div class="flex items-center gap-2 text-navy-900 font-semibold text-sm mb-2">
+                <i class="fa-solid fa-heart text-gold-600"></i>
+                <span>Personal Interests</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">
+                  <i class="fa-solid fa-music text-gold-600 mr-1"></i> Singing
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">
+                  <i class="fa-solid fa-utensils text-gold-600 mr-1"></i> Cooking
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Key Highlights Card -->
+        <div class="lg:col-span-5 reveal">
+          <div class="rounded-3xl bg-navy-900 text-white p-6 sm:p-8 shadow-xl border border-navy-800 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/10 rounded-full blur-2xl"></div>
+            <h3 class="font-display text-lg font-bold text-gold-400 mb-6 flex items-center gap-2">
+              <i class="fa-solid fa-award"></i>
+              <span>Core Value Proposition</span>
+            </h3>
+
+            <ul class="space-y-5">
+              <li class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-navy-800 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
+                  <i class="fa-solid fa-shield-halved text-sm"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white text-sm">Regulatory &amp; Risk Mindset</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">Trained in AML/KYC due diligence, liquidity risk assessment, and global banking stability frameworks.</p>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-navy-800 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
+                  <i class="fa-solid fa-scale-balanced text-sm"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white text-sm">Fund &amp; Derivatives Operations</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">Solid grasp of Hedge Fund Accounting, NAV reconciliation workflows, and derivative instruments.</p>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-navy-800 border border-gold-500/30 flex items-center justify-center text-gold-400 flex-shrink-0 mt-0.5">
+                  <i class="fa-solid fa-database text-sm"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white text-sm">Data &amp; Reporting Proficiency</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">Skilled in Excel reporting, SQL querying, and interactive dashboards in Power BI &amp; Tableau.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS & COMPETENCIES SECTION ==================== -->
+  <section id="skills" class="py-20 sm:py-24 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <div class="inline-flex items-center gap-2 text-gold-600 font-semibold text-xs sm:text-sm uppercase tracking-widest mb-2">
+          <span>Capabilities &amp; Stack</span>
+        </div>
+        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900">
+          Domain &amp; Technical Expertise
+        </h2>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base">
+          A blend of middle- and back-office investment banking operations knowledge paired with modern business intelligence tools.
+        </p>
+      </div>
+
+      <!-- Interactive Filter Tabs -->
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-3 reveal">
+        <button data-filter="all" class="skill-filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-white shadow-sm transition-all">
+          All Competencies
+        </button>
+        <button data-filter="finance" class="skill-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition-all">
+          Investment Banking Ops
+        </button>
+        <button data-filter="analytics" class="skill-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition-all">
+          Data &amp; BI Tools
+        </button>
+        <button data-filter="quality" class="skill-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-navy-900 transition-all">
+          Engineering &amp; Quality
+        </button>
+      </div>
+
+      <!-- Skills Cards Grid -->
+      <div id="skills-grid" class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+        
+        <!-- Card 1: Investment Banking Operations -->
+        <div data-category="finance" class="skill-card rounded-3xl bg-white p-7 border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-gold-500/50 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-landmark"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-navy-900">Investment Banking Operations</h3>
+          <p class="text-xs text-slate-500 mt-1 mb-5">Compliance, Trade Lifecycle &amp; Asset Servicing</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-navy-900/5 text-navy-900 font-medium text-xs border border-navy-900/10">AML / KYC Compliance</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-900/5 text-navy-900 font-medium text-xs border border-navy-900/10">Derivatives</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-900/5 text-navy-900 font-medium text-xs border border-navy-900/10">Hedge Fund Accounting</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-900/5 text-navy-900 font-medium text-xs border border-navy-900/10">Fund Accounting</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-900/5 text-navy-900 font-medium text-xs border border-navy-900/10">Risk Management</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-900/5 text-navy-900 font-medium text-xs border border-navy-900/10">Banking Regulations</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Data Analytics & BI Tools -->
+        <div data-category="analytics" class="skill-card rounded-3xl bg-white p-7 border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-gold-500/50 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gold-500/15 text-gold-700 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-navy-900">Data Analytics &amp; BI Tools</h3>
+          <p class="text-xs text-slate-500 mt-1 mb-5">Reporting, Visualization &amp; Querying</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-900 font-medium text-xs border border-amber-200/80">Microsoft Excel</span>
+            <span class="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-900 font-medium text-xs border border-amber-200/80">Power BI</span>
+            <span class="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-900 font-medium text-xs border border-amber-200/80">Tableau</span>
+            <span class="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-900 font-medium text-xs border border-amber-200/80">SQL</span>
+            <span class="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-900 font-medium text-xs border border-amber-200/80">MS-CIT</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Quality & Analytical Foundations -->
+        <div data-category="quality" class="skill-card rounded-3xl bg-white p-7 border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-gold-500/50 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 text-navy-800 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-navy-900">Quality &amp; Process Rigor</h3>
+          <p class="text-xs text-slate-500 mt-1 mb-5">Engineering Discipline &amp; Controls</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 font-medium text-xs border border-slate-200">Quality Assurance</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 font-medium text-xs border border-slate-200">Process Compliance</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 font-medium text-xs border border-slate-200">Root Cause Analysis</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 font-medium text-xs border border-slate-200">Corporate Governance Review</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 font-medium text-xs border border-slate-200">Documentation Accuracy</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED CASE STUDY SECTION ==================== -->
+  <section id="projects" class="py-20 sm:py-24 bg-white border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal">
+        <div class="flex items-center gap-2 text-gold-600 font-semibold text-xs sm:text-sm uppercase tracking-widest mb-2">
+          <span class="w-8 h-0.5 bg-gold-500"></span>
+          <span>Research &amp; Financial Analysis</span>
+        </div>
+        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900">
+          Featured Banking Case Study
+        </h2>
+      </div>
+
+      <!-- Case Study Spotlight Card -->
+      <div class="mt-10 rounded-3xl bg-gradient-to-br from-navy-900 via-navy-900 to-navy-800 text-white p-7 sm:p-10 lg:p-12 shadow-2xl border border-navy-700 reveal">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="flex-1">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-400 text-xs font-semibold mb-4">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+              <span>Global Banking Crisis &amp; Risk Analysis</span>
+            </div>
+
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white leading-snug">
+              Credit Suisse Collapse &amp; UBS Acquisition Case Study
+            </h3>
+
+            <p class="mt-4 text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
+              Conducted an in-depth financial and regulatory research study on the 2023 Credit Suisse banking crisis and its emergency acquisition by UBS—examining systemic risk triggers, depositor confidence erosion, and central bank intervention mechanisms.
+            </p>
+
+            <!-- 3 Key Analytical Pillars -->
+            <div class="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="p-4 rounded-2xl bg-navy-950/60 border border-slate-800">
+                <div class="text-gold-400 text-sm font-bold flex items-center gap-2">
+                  <i class="fa-solid fa-droplet"></i>
+                  <span>Liquidity Risk</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+                  Evaluated acute liquidity outflows, asset-liability mismatches, and market contagion pressures.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-navy-950/60 border border-slate-800">
+                <div class="text-gold-400 text-sm font-bold flex items-center gap-2">
+                  <i class="fa-solid fa-building-columns"></i>
+                  <span>Corporate Governance</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+                  Assessed internal control failures, risk oversight gaps, and institutional trust erosion.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-navy-950/60 border border-slate-800">
+                <div class="text-gold-400 text-sm font-bold flex items-center gap-2">
+                  <i class="fa-solid fa-scale-unbalanced-flip"></i>
+                  <span>Regulatory Intervention</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+                  Analyzed FINMA &amp; Swiss National Bank stabilization frameworks and UBS merger structuring.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-8 flex flex-wrap items-center gap-4">
+              <button id="open-case-study-modal"
+                      class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-lg shadow-gold-500/20 transition-all hover:-translate-y-0.5">
+                <span>Read Key Takeaways</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+
+              <a href="https://github.com/sharde284-design" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-800 hover:bg-navy-700 text-slate-200 border border-slate-700 text-sm font-semibold transition-colors">
+                <i class="fa-brands fa-github"></i>
+                <span>View GitHub Profile</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE, CERTIFICATIONS & EDUCATION ==================== -->
+  <section id="experience" class="py-20 sm:py-24 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <div class="inline-flex items-center gap-2 text-gold-600 font-semibold text-xs sm:text-sm uppercase tracking-widest mb-2">
+          <span>Background &amp; Credentials</span>
+        </div>
+        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900">
+          Experience, Certifications &amp; Education
+        </h2>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-10">
+        
+        <!-- Left Column: Work Experience & Specialized Certifications -->
+        <div class="space-y-8 reveal">
+          <!-- Work Experience Block -->
+          <div>
+            <h3 class="font-display text-xl font-bold text-navy-900 flex items-center gap-2.5 mb-5">
+              <span class="w-9 h-9 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-sm">
+                <i class="fa-solid fa-briefcase"></i>
+              </span>
+              <span>Work Experience</span>
+            </h3>
+
+            <div class="rounded-3xl bg-white p-6 sm:p-7 border border-slate-200 shadow-sm relative">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full bg-gold-500/15 text-gold-700 text-xs font-bold">
+                  05/2021 – 12/2021 (6 Months)
+                </span>
+                <span class="text-xs font-medium text-slate-500">
+                  <i class="fa-solid fa-location-dot text-gold-600 mr-1"></i> Pune, India
+                </span>
+              </div>
+              <h4 class="font-display text-lg font-bold text-navy-900">Quality Engineer</h4>
+              <p class="text-sm font-semibold text-slate-700 mt-0.5">Yazaki India</p>
+              <ul class="mt-4 space-y-2 text-sm text-slate-600 list-disc list-inside">
+                <li>Maintained strict quality assurance standards, compliance checklists, and process accuracy across production workflows.</li>
+                <li>Developed strong attention to detail, root-cause verification, and structured reporting habits directly transferable to financial operations.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Certifications Block -->
+          <div>
+            <h3 class="font-display text-xl font-bold text-navy-900 flex items-center gap-2.5 mb-5">
+              <span class="w-9 h-9 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-sm">
+                <i class="fa-solid fa-certificate"></i>
+              </span>
+              <span>Professional Courses &amp; Certifications</span>
+            </h3>
+
+            <div class="space-y-4">
+              <div class="rounded-2xl bg-white p-5 border border-slate-200 shadow-sm flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 text-gold-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-navy-900 text-base">Certified Investment Banking Operations Professional (CIBOP)</h4>
+                  <p class="text-xs sm:text-sm font-medium text-gold-700 mt-0.5">Imarticus Learning</p>
+                  <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                    Comprehensive training in KYC/AML, Derivatives, Hedge Fund Accounting, Excel, Power BI, Tableau, and SQL.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-white p-5 border border-slate-200 shadow-sm flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 text-gold-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i class="fa-solid fa-coins"></i>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-navy-900 text-base">Investment Banking Course</h4>
+                  <p class="text-xs sm:text-sm font-medium text-gold-700 mt-0.5">Pegasus Institution</p>
+                  <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                    Foundational principles of capital markets, financial instruments, and banking operations.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-white p-5 border border-slate-200 shadow-sm flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 text-navy-800 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-navy-900 text-base">MS-CIT Certification</h4>
+                  <p class="text-xs text-slate-600 mt-1">Maharashtra State Certificate in Information Technology &amp; Office Productivity.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Academic Education Timeline -->
+        <div class="reveal">
+          <h3 class="font-display text-xl font-bold text-navy-900 flex items-center gap-2.5 mb-5">
+            <span class="w-9 h-9 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-sm">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </span>
+            <span>Academic Education</span>
+          </h3>
+
+          <div class="relative pl-6 border-l-2 border-gold-500/40 space-y-6">
+            
+            <!-- B.E. Electrical -->
+            <div class="relative rounded-3xl bg-white p-6 border border-slate-200 shadow-sm">
+              <span class="absolute -left-[33px] top-7 w-4 h-4 rounded-full bg-gold-500 border-4 border-slate-50"></span>
+              <span class="inline-block px-3 py-1 rounded-full bg-navy-900 text-gold-400 text-xs font-bold mb-2">
+                Graduated 2020
+              </span>
+              <h4 class="font-display text-lg font-bold text-navy-900">
+                Bachelor of Engineering (B.E.) — Electrical
+              </h4>
+              <p class="text-sm font-medium text-slate-700 mt-1">
+                Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU)
+              </p>
+              <p class="text-xs text-slate-500 mt-1">Nagpur, Maharashtra</p>
+            </div>
+
+            <!-- H.S.S.C -->
+            <div class="relative rounded-3xl bg-white p-6 border border-slate-200 shadow-sm">
+              <span class="absolute -left-[33px] top-7 w-4 h-4 rounded-full bg-navy-800 border-4 border-slate-50"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">
+                  2013
+                </span>
+                <span class="text-xs font-semibold text-navy-900 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-lg">
+                  Aggregate: 50%
+                </span>
+              </div>
+              <h4 class="font-display text-base font-bold text-navy-900">
+                Higher Secondary School Certificate (H.S.S.C)
+              </h4>
+              <p class="text-sm text-slate-600 mt-1">State Board of Maharashtra</p>
+            </div>
+
+            <!-- S.S.C -->
+            <div class="relative rounded-3xl bg-white p-6 border border-slate-200 shadow-sm">
+              <span class="absolute -left-[33px] top-7 w-4 h-4 rounded-full bg-navy-800 border-4 border-slate-50"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">
+                  2011
+                </span>
+                <span class="text-xs font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-lg">
+                  Aggregate: 80.36%
+                </span>
+              </div>
+              <h4 class="font-display text-base font-bold text-navy-900">
+                Secondary School Certificate (S.S.C)
+              </h4>
+              <p class="text-sm text-slate-600 mt-1">State Board of Maharashtra</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT & FOOTER SECTION ==================== -->
+  <section id="contact" class="py-20 sm:py-24 bg-navy-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 hero-grid opacity-50 pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <span class="text-gold-400 font-semibold text-xs sm:text-sm uppercase tracking-widest">Get In Touch</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-white mt-2">
+          Let’s Connect for Opportunities
+        </h2>
+        <p class="mt-3 text-slate-300 text-sm sm:text-base">
+          Available for roles in Investment Banking Operations, KYC/AML Compliance, Fund Accounting, and Financial Data Analysis.
+        </p>
+      </div>
+
+      <!-- Contact Action Cards -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        
+        <!-- Email Card with Copy Helper -->
+        <div class="rounded-2xl bg-navy-800/90 border border-slate-700/80 p-5 flex flex-col justify-between hover:border-gold-500/50 transition-colors">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Email Address</p>
+            <a href="mailto:sharde284@gmail.com" class="text-sm font-bold text-white hover:text-gold-400 break-all mt-1 block">
+              sharde284@gmail.com
+            </a>
+          </div>
+          <button id="copy-email-btn" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 hover:text-gold-300">
+            <i class="fa-regular fa-copy"></i>
+            <span>Copy Email</span>
+          </button>
+        </div>
+
+        <!-- Phone Card -->
+        <div class="rounded-2xl bg-navy-800/90 border border-slate-700/80 p-5 flex flex-col justify-between hover:border-gold-500/50 transition-colors">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Phone / WhatsApp</p>
+            <a href="tel:+917378942993" class="text-sm font-bold text-white hover:text-gold-400 mt-1 block">
+              +91 7378942993
+            </a>
+          </div>
+          <a href="tel:+917378942993" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 hover:text-gold-300">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>Call Directly</span>
+          </a>
+        </div>
+
+        <!-- LinkedIn Card -->
+        <div class="rounded-2xl bg-navy-800/90 border border-slate-700/80 p-5 flex flex-col justify-between hover:border-gold-500/50 transition-colors">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">LinkedIn</p>
+            <p class="text-sm font-bold text-white mt-1">Femina Sandip Harde</p>
+          </div>
+          <a href="https://www.linkedin.com/in/femina-sandip-harde-0b606b454" target="_blank" rel="noopener noreferrer"
+             class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 hover:text-gold-300">
+            <span>Connect on LinkedIn</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+
+        <!-- GitHub Card -->
+        <div class="rounded-2xl bg-navy-800/90 border border-slate-700/80 p-5 flex flex-col justify-between hover:border-gold-500/50 transition-colors">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">GitHub</p>
+            <p class="text-sm font-bold text-white mt-1">@sharde284-design</p>
+          </div>
+          <a href="https://github.com/sharde284-design" target="_blank" rel="noopener noreferrer"
+             class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 hover:text-gold-300">
+            <span>Explore Repositories</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Resume Banner -->
+      <div class="mt-12 rounded-3xl bg-navy-800 border border-gold-500/30 p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 reveal">
+        <div class="text-center sm:text-left">
+          <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+            Want a copy of Femina’s full curriculum vitae?
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1">
+            Download the official PDF resume directly for offline review or recruitment records.
+          </p>
+        </div>
+        <a href="assets/Femina Sandip Harde.pdf" download="Femina Sandip Harde.pdf"
+           class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-lg shadow-gold-500/20 whitespace-nowrap transition-all hover:-translate-y-0.5">
+          <i class="fa-solid fa-download"></i>
+          <span>Download Resume (PDF)</span>
+        </a>
+      </div>
+
+      <!-- Footer Copyright -->
+      <footer class="mt-14 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="current-year"></span> Femina Sandip Harde. All rights reserved.</p>
+        <p>Nagpur, Maharashtra, India</p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ==================== CASE STUDY DEEP-DIVE MODAL ==================== -->
+  <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/80 backdrop-blur-sm p-4">
+    <div class="bg-white text-navy-900 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8 relative">
+      <button id="close-case-study-modal" aria-label="Close Modal"
+              class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition-colors">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <span class="inline-block px-3 py-1 rounded-full bg-gold-500/15 text-gold-700 text-xs font-bold mb-3">
+        Case Study Breakdown
+      </span>
+      <h3 class="font-display text-xl sm:text-2xl font-extrabold text-navy-900 pr-8">
+        Credit Suisse Collapse &amp; UBS Acquisition (2023)
+      </h3>
+
+      <div class="mt-5 space-y-4 text-sm text-slate-600 leading-relaxed">
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-navy-900 mb-1">1. Background &amp; Liquidity Crisis</h4>
+          <p>
+            Examined the multi-year buildup of risk management lapses, reputational scandals, and rapid client deposit withdrawals in late 2022 and March 2023 that eroded Credit Suisse’s liquidity buffers despite meeting baseline capital ratios.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-navy-900 mb-1">2. Corporate Governance &amp; Operational Risk</h4>
+          <p>
+            Analyzed how recurring compliance failures, leadership turnover, and delayed restructuring weakened investor confidence and caused credit default swap (CDS) spreads to spike sharply.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-navy-900 mb-1">3. Regulatory Intervention &amp; UBS Merger</h4>
+          <p>
+            Studied the emergency weekend intervention brokered by Swiss authorities (FINMA, Swiss National Bank, and the Federal Council) leading to UBS’s acquisition of Credit Suisse, including AT1 bond write-downs and systemic contagion containment.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-slate-200 flex justify-end">
+        <button id="close-case-study-btn-bottom"
+                class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm transition-colors">
+          Close Summary
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-navy-900 text-white border border-gold-500/50 px-4 py-3 rounded-xl shadow-2xl text-sm font-medium">
+    <i class="fa-solid fa-circle-check text-gold-400"></i>
+    <span id="toast-message">Email copied to clipboard!</span>
+  </div>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Set Current Year in Footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 2. Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        mobileMenuIcon.className = isHidden ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuIcon.className = 'fa-solid fa-bars text-xl';
+        });
+      });
+
+      // 3. Scroll Reveal Animation via IntersectionObserver
+      const revealElements = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      // 4. Interactive Skill Category Filter
+      const filterBtns = document.querySelectorAll('.skill-filter-btn');
+      const skillCards = document.querySelectorAll('.skill-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          // Update active button styles
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+            b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          });
+          btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+
+          // Filter cards
+          skillCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // 5. Case Study Modal Logic
+      const modal = document.getElementById('case-study-modal');
+      const openModalBtn = document.getElementById('open-case-study-modal');
+      const closeModalBtn = document.getElementById('close-case-study-modal');
+      const closeModalBtnBottom = document.getElementById('close-case-study-btn-bottom');
+
+      const openModal = () => {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      };
+
+      const closeModal = () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      };
+
+      openModalBtn.addEventListener('click', openModal);
+      closeModalBtn.addEventListener('click', closeModal);
+      closeModalBtnBottom.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      // 6. Copy Email to Clipboard with Toast Notification
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+
+      function showToast(message) {
+        toastMsg.textContent = message;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 3000);
+      }
+
+      copyEmailBtn.addEventListener('click', () => {
+        const email = 'sharde284@gmail.com';
+        const tempInput = document.createElement('input');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('Email copied: sharde284@gmail.com');
+      });
+    });
+  </script>
+</body>
+</html>
